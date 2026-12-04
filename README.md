@@ -24,7 +24,7 @@ Python · OpenCV · MediaPipe · [otras librerías que uses]
 
 ## ¿Por qué lo hice?
 
-Tras haber estudiado Fisioterapia algunos años, tomé la decisión de unir tecnología con salud, por lo que estudiar programación, IA, más anatomía, biomecánica y demás, me llevan al objetivo de facilitar el área laboral del personal de salud al igual que proporcionar mejores herramientas a los pacientes para el entendimiento de sus padecimientos. 
+Tras haber estudiado Fisioterapia algunos años, tomé la decisión de unir tecnología con salud, por lo que estudiar programación, IA, más anatomía, biomecánica y demás, me llevan al objetivo de intentar facilitar el área laboral del personal de salud al igual que proporcionar mejores herramientas a los pacientes para el entendimiento de sus padecimientos. 
 
 ## Próximos pasos
 
