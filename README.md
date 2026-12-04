@@ -30,10 +30,10 @@ Tras haber estudiado Fisioterapia algunos años, tomé la decisión de unir tecn
 
 - Refactorizar el código en módulos.
 - Integración de asistente O IA conversacional amigable
-- Visor 3d automático navegable
+- Visor 3D automático navegable
 - Modo automático (el historial clínico ubica la zona en el 3D)
 - Animación 4D (el 3D se mueve con el paciente)
 
 ## Autor
 
-[Alan de Jesus Solano Castillo] · Estudiante de Ingeniería en Sistemas (UVEG)
+Alan de Jesus Solano Castillo · Estudiante de Ingeniería en Sistemas (UVEG)
